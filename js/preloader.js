@@ -3,7 +3,7 @@
   F.preloader = {
     run: function () {
       var el = document.querySelector('.preloader');
-      if (!el) return F.nav.arrive();
+      if (!el || document.documentElement.classList.contains('is-nav')) { F.smooth.start(); return F.nav.arrive(); }
       F.smooth.stop();
       return new Promise(function (resolve) {
         var count = el.querySelector('.preloader__count'), bar = el.querySelector('.preloader__bar'), word = el.querySelector('.preloader__word span');
