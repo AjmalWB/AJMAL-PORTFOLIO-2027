@@ -23,3 +23,11 @@
 .langs li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line)}
 .langs span:last-child{color:var(--accent);font:500 .72rem var(--f-mono)}
 #skills li{display:flex;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line);font:500 clamp(1.05rem,1.8vw,1.4rem) var(--f-display)}#skills small{font:500 .66rem var(--f-mono);color:var(--accent)}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.chips span{padding:11px 18px;border:1px solid var(--line);border-radius:99px;font:500 .72rem var(--f-mono);transition:.35s}.chips span:hover{background:var(--accent);border-color:var(--accent)}
+
+/* Behind the work: round 3D gallery */
+.ringsec{overflow:hidden}
+#about-ring .ring3d__item{border-radius:16px}
+@media(hover:none){#about-ring .ring3d__item img{filter:none}}
+
+.ringsec{overflow:hidden}
+@media(max-width:640px){.page-hero .row,.section .row{--bs-gutter-x:1.5rem}}
