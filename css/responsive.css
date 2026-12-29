@@ -1,0 +1,13 @@
+/* Mobile-first adjustments that go beyond "shrink the desktop" */
+@media(max-width:999px){
+  :root{--header-h:64px}
+  .section{padding-block:clamp(56px,12vw,100px)}
+}
+@media(max-width:640px){
+  .cta{padding:15px 24px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}.filters button{flex:none}
+  .footer__grid{grid-template-columns:1fr}
+}
+@media(hover:none){body::after{display:none}.cta:hover::before{transform:translateY(101%)}.cta:hover{color:inherit;border-color:var(--fg)}}
+@media(max-width:640px){.section .row{--bs-gutter-x:1.5rem}}

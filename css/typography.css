@@ -1,0 +1,16 @@
+body{font:400 clamp(.95rem,1.02vw,1.05rem)/1.6 var(--f-body);color:var(--fg)}
+.display{font-family:var(--f-display);font-weight:600;letter-spacing:-.065em;line-height:.88;text-transform:lowercase}
+.h-xl{font-size:clamp(3.4rem,13vw,14rem)}
+.h-lg{font-size:clamp(2.6rem,8vw,8rem)}
+.h-md{font-size:clamp(1.9rem,4.6vw,4.2rem);line-height:.95}
+.h-sm{font:600 clamp(1.15rem,1.7vw,1.5rem)/1.2 var(--f-display);letter-spacing:-.03em}
+.lead{font-size:clamp(1.02rem,1.5vw,1.3rem);font-weight:400;line-height:1.5;color:#cfccc6;max-width:56ch}
+.mono,.eyebrow{font:500 .72rem/1.4 var(--f-mono);letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{color:var(--accent);display:inline-flex;align-items:center;gap:.7em}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+.dim{color:var(--dim)}
+.outline{color:transparent;-webkit-text-stroke:1.5px var(--fg)}
+.accent{color:var(--accent)}
+.blk{display:block}
+.split-line{overflow:hidden;display:block}
+h1,h2,h3,h4,p{margin:0}

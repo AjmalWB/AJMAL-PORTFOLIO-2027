@@ -1,0 +1,37 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{background:var(--bg);overflow-x:clip;min-height:100svh;-webkit-font-smoothing:antialiased}
+body.is-loading{overflow:hidden}
+img,svg,video,canvas{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+::selection{background:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:fixed;left:12px;top:-60px;z-index:10001;background:var(--accent);color:#fff;padding:10px 16px}
+.skip-link:focus{top:12px}
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)!important}
+.row{--bs-gutter-y:0}
+.section{padding-block:clamp(70px,11vw,170px);position:relative}
+.rule{height:1px;background:var(--line);border:0}
+main{position:relative;z-index:1}
+/* grain overlay */
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9000;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* reveal helpers (set up by animations.js; visible by default if JS fails) */
+.js [data-reveal]{opacity:0;transform:translateY(40px)}
+.js .img-reveal{clip-path:inset(0 0 100% 0)}
+.js .img-reveal img{transform:scale(1.25)}
+.js [data-split]{visibility:hidden}
+
+/* 3D scene helpers */
+.persp{perspective:1200px;perspective-origin:50% 40%}
+.t3d{transform-style:preserve-3d;will-change:transform}
+#bg3d{position:fixed;inset:0;z-index:0;pointer-events:none}
+#bg3d canvas{width:100%;height:100%;display:block}
+#bg-video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.28;pointer-events:none}
+.bgfade{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(80% 60% at 50% 0,transparent,rgba(5,5,5,.55))}
+main,.footer{position:relative;z-index:1}

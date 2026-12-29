@@ -1,0 +1,17 @@
+/* variables.css — change the whole look from here */
+@font-face{font-family:'Inter';src:url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Michroma';src:url('../assets/fonts/michroma-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+:root{
+  --bg:#050505;--bg-2:#0d0d0d;--bg-3:#161616;
+  --fg:#f4f3ef;--dim:#8a8884;--line:rgba(244,243,239,.14);
+  --accent:#e10b1f;          /* signature red (matches the reference look) — change here to re-theme */
+  --accent-soft:rgba(225,11,31,.18);
+  --f-display:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;   /* big lowercase headings */
+  --f-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-mono:'Inter',system-ui,sans-serif;                                /* small labels */
+  --f-logo:'Michroma','Inter',sans-serif;                               /* wide logo font */
+  --pad:clamp(18px,4vw,64px);--maxw:1560px;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-io:cubic-bezier(.76,0,.24,1);
+  --header-h:84px;
+  --bs-body-bg:#050505;--bs-body-color:#f4f3ef;--bs-gutter-x:clamp(14px,2vw,32px);
+}

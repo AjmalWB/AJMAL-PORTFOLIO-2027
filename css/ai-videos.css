@@ -1,0 +1,18 @@
+/* AI video cards (9:16, 5-second previews) */
+.vcard{display:block;transform-style:preserve-3d}
+.vcard__frame{position:relative;display:block;aspect-ratio:9/16;overflow:hidden;background:var(--bg-3);border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.vcard__frame video,.vcard__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.vcard:hover .vcard__frame video,.vcard:hover .vcard__frame img{transform:scale(1.06)}
+.vcard__scan{position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,rgba(0,0,0,.12) 3px 4px);opacity:.5;pointer-events:none}
+.vcard__badge{position:absolute;left:12px;top:12px;display:flex;align-items:center;gap:7px;padding:5px 11px;border-radius:99px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);font:600 .64rem var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.vcard__badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}
+.vcard__go{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--accent);transform:scale(.7);opacity:0;transition:.5s var(--ease)}
+.vcard:hover .vcard__go{transform:none;opacity:1}
+.vcard__go svg{width:18px;height:18px}
+.vcard__meta{display:grid;gap:2px;padding-top:12px}
+.vcard__meta small{font:600 .66rem var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.vcard__meta strong{font:600 1rem/1.25 var(--f-body);letter-spacing:-.01em}
+.vcard__meta em{font:500 .76rem var(--f-body);font-style:normal;color:var(--dim)}
+.vcard:hover em{color:#fff}
+.ai-head{display:grid;gap:22px}
+.ai-grid-sec{padding-bottom:clamp(60px,9vw,120px)}

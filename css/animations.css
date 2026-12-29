@@ -1,0 +1,10 @@
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(229,38,45,.6)}50%{box-shadow:0 0 0 9px rgba(229,38,45,0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes scrollcue{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .js [data-reveal]{opacity:1!important;transform:none!important}
+  .js .img-reveal{clip-path:none!important}.js .img-reveal img{transform:none!important}
+}

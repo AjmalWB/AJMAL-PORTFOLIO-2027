@@ -1,0 +1,24 @@
+.contact-grid{display:grid;gap:50px;padding-block:20px clamp(60px,9vw,120px)}
+@media(min-width:960px){.contact-grid{grid-template-columns:1fr 1.1fr;gap:90px;align-items:start}}
+.cinfo li{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--line)}
+.cinfo li:first-child{border-top:1px solid var(--line)}
+.cinfo a,.cinfo span.v{font:600 clamp(1.15rem,2.4vw,1.9rem)/1.2 var(--f-display);letter-spacing:-.02em;word-break:break-word}
+.cinfo a:hover{color:var(--accent)}
+.csocial{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.csocial a{padding:11px 18px;border:1px solid var(--line);border-radius:99px;font:500 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;transition:.35s}
+.csocial a:hover{background:var(--accent);border-color:var(--accent)}
+.form{display:grid;gap:26px}
+.field{display:grid;gap:8px;position:relative}
+.field label{font:500 .64rem var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.field input,.field select,.field textarea{font:400 1.1rem var(--f-body);color:var(--fg);background:transparent;border:0;border-bottom:1px solid var(--line);padding:12px 0;outline:none;width:100%;border-radius:0;transition:border-color .4s}
+.field select option{background:#181818}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}
+.field .err{color:var(--accent);font:500 .66rem var(--f-mono);min-height:1em}
+.form .status{min-height:1.5em;font:500 .8rem var(--f-mono);color:#7ee0a2}
+.field.is-bad input,.field.is-bad textarea{border-color:var(--accent)}
+.field .form-control,.field .form-select{box-shadow:none!important;background-color:transparent!important;color:var(--fg)!important;border-radius:0}
+.field .form-select{background-image:none}
+.contact-photo{aspect-ratio:4/5;max-height:520px;overflow:hidden;margin-bottom:30px;background:var(--bg-3)}
+.contact-photo img{width:100%;height:100%;object-fit:cover;object-position:top;filter:grayscale(1);transition:filter .8s}
+.contact-photo:hover img{filter:none}
+.contact-grid{padding-block:20px clamp(60px,9vw,120px)}

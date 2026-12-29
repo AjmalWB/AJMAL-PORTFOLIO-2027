@@ -1,0 +1,2 @@
+Put your AI videos here (any length, any size).
+Then double-click UPDATE-ASSETS.bat in the main folder: it trims each to 5 seconds, compresses it, and adds it to the site.

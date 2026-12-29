@@ -1,0 +1,11 @@
+{
+  "name": "ajmal-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Ajmal — 3D multimedia designer portfolio (static site). Node is only needed for the optional asset tool.",
+  "scripts": {
+    "assets": "node tools/update-assets.js",
+    "serve": "npx serve ."
+  },
+  "optionalDependencies": { "sharp": "^0.33.5" }
+}

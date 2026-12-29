@@ -1,0 +1,10 @@
+{
+  "_help": "Folders to scan. Relative paths are inside this project. Edit/add your own folders. Windows paths need double backslashes.",
+  "photos":   ["assets/images"],
+  "posters":  ["C:\\posters"],
+  "creative": ["C:\\ajueay"],
+  "aiVideos": ["C:\\ai videos", "assets/ai videos", "assets/ai-videos"],
+  "imageMaxWidth": 1600,
+  "videoSeconds": 5,
+  "videoWidth": 720
+}
